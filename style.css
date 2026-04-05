@@ -1,0 +1,248 @@
+*{
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items : center;
+    padding: 0 40px;
+    height: 64px;
+    border-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.logo{
+    font-size: 18px;
+    font-weight: 700;
+    color:#111;
+}
+
+.nav-links{
+   display:flex;
+   gap: 32px;
+   list-style: none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+}
+
+.nav-links a:hover{
+    color: #0070f3;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    color: #111;
+}
+
+.hero{
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 80px;
+    background-color: #f9f9f9;
+}
+
+.hero h1{
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.highlight{
+    color: #0070f3;
+}
+
+.hero p{
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 32px;
+}
+
+.btn{
+    display: inline-block;
+    background-color: #0070f3;
+    color: white;
+    text-decoration: none;  /*myself*/
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    width: fit-content;
+    transition: background-color 0.2s;
+}
+
+.btn:hover{
+    background-color: #005bcc;
+}
+
+.about{
+    padding: 80px;
+    background-color: #ffffff;
+}
+
+.about h2{
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.about p{
+    font-size: 18px;
+    color: #555;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.projects{
+    padding: 80px;
+    background-color: #f9f9f9;
+}
+
+.projects h2{
+    font-size: 36px;
+    margin-bottom: 32px;
+}
+
+.contact{
+    padding: 80px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+.contact h2{
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.contact p{
+    font-size: 18px;
+    color: #aaa 
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.project-card{
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap : 12px;
+    transition: box-shadow 0.2s;
+}
+
+.project-card:hover{
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.card-top{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.project-card p{
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.card-tags{
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag{
+    background: #f0f4ff;
+    color: #0070f3;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.card-link{
+    color: #0070f3;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card-link:hover{
+    text-decoration:underline;
+}
+
+.contact{
+    padding: 100px 80px;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+.contact h2{
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.contact p{
+    font-size: 18px;
+    color: #aaa;
+    margin-bottom: 36px;
+}
+
+.btn-white{
+    display: inline-block;
+    background: white;
+    color: #111;
+    padding: 14px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-white:hover{
+    background: #e5e5e5;
+}
+
+.social-links{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 42px;
+}
+
+.social-links a{
+    color:#aaa;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.social-links a:hover{
+    color: white;
+}
+
+footer{
+    background: #0a0a0a;
+    color: #555;
+    text-align: center;
+    padding: 24px;
+    font-size: 14px;
+}
